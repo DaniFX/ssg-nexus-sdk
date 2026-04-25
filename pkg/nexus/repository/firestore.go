@@ -1,10 +1,10 @@
 package repository
 
 import (
+	"cloud.google.com/go/firestore"
 	"context"
 	"errors"
-	"github.com/DaniFX/ssg-nexus-sdk/pkg/nexus" 
-	"cloud.google.com/go/firestore"
+	"github.com/DaniFX/ssg-nexus-sdk/pkg/nexus"
 )
 
 type Repository struct {
