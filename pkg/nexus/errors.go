@@ -8,6 +8,11 @@ const (
 	ErrImmutableRecord  = "ERR_IMMUTABLE_RECORD"
 	ErrValidationFailed = "ERR_VALIDATION_FAILED"
 	ErrInternal         = "ERR_INTERNAL"
+	ErrFileNotFound     = "ERR_FILE_NOT_FOUND"
+	ErrInvalidFileType  = "ERR_INVALID_FILE_TYPE"
+	ErrFileTooLarge     = "ERR_FILE_TOO_LARGE"
+	ErrStorageUpload    = "ERR_STORAGE_UPLOAD_FAILED"
+	ErrSignedURLError   = "ERR_SIGNED_URL_GENERATION"
 )
 
 // NexusError rappresenta la struttura standard di un errore nel sistema
